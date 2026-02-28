@@ -1,0 +1,1 @@
+lsof -i :3000 | grep -v COMMAND | awk '{print $2}' | xargs kill -9 2>/dev/null || echo "No process killed"
